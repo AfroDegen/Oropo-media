@@ -1,9 +1,11 @@
 # Oropo Media
 
-Static, responsive website for Oropo Media. The site uses plain HTML, CSS and JavaScript and can be previewed locally without a build step.
+Responsive one-page website for Oropo Media. The site uses semantic HTML, custom CSS and a small vanilla JavaScript file. It has no build step or runtime framework; open `index.html` directly or serve the folder with any static file server.
 
-## Preview
+## Contact links
 
-Open `index.html` in a browser, or serve this directory with any static file server. The page includes print and branding enquiries, online marketing enquiries and a general WhatsApp link.
+Enquiry links open WhatsApp at `+234 805 648 0663` with a service-specific prefilled message. Visuals are external Unsplash reference images with captions identifying them as references; they are not represented as Oropo Media projects.
 
-The WhatsApp links use the Oropo Media number `+234 805 648 0663` in international format.
+## Before launch
+
+Replace reference imagery with approved Oropo Media images when available. Confirm the wordmark treatment, brand colours, and public website URL used in the Open Graph metadata.
