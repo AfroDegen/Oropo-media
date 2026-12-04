@@ -96,8 +96,8 @@ a {
   color:var(--rust)
 }
 .nav-cta {
-  padding:.68rem 1rem;
-  border:1px solid var(--ink)
+  padding:.5rem 0;
+  border-bottom:1px solid var(--ink)
 }
 .nav-cta span,.site-footer>a:not(.wordmark) span {
   color:var(--rust);
@@ -158,8 +158,8 @@ a {
   min-height:48px;
   display:inline-flex;
   align-items:center;
-  gap:1.4rem;
   padding:.85rem 1.15rem;
+  border-radius:999px;
   text-decoration:none;
   font-size:.78rem;
   font-weight:650;
@@ -496,24 +496,18 @@ a {
 .whatsapp-float {
   position:fixed;
   z-index:5;
-  right:24px;
-  bottom:23px;
-  width:50px;
-  height:50px;
-  border-radius:50%;
-  display:grid;
-  place-items:center;
+  right:20px;
+  bottom:20px;
+  padding:.8rem 1.1rem;
+  border-radius:999px;
   background:#287c53;
   color:#fff;
-  box-shadow:0 2px 8px #0002
+  font-size:.75rem;
+  font-weight:650;
+  text-decoration:none
 }
 .whatsapp-float:hover {
   background:#1d6542
-}
-.whatsapp-float svg {
-  width:23px;
-  height:23px;
-  fill:currentColor
 }
 a:focus-visible,button:focus-visible {
   outline:2px solid var(--rust);
@@ -616,9 +610,8 @@ a:focus-visible,button:focus-visible {
   }
   .site-header nav .nav-cta {
     align-self:flex-start;
-    border:1px solid var(--ink);
     margin-top:.8rem;
-    padding:.75rem 1rem
+    padding:.75rem 0
   }
   .hero {
     padding:62px 7% 84px;
@@ -812,8 +805,6 @@ a:focus-visible,button:focus-visible {
     justify-self:end
   }
   .whatsapp-float {
-    width:46px;
-    height:46px;
     right:15px;
     bottom:15px
   }
