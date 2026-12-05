@@ -1,12 +1,12 @@
 :root {
   color-scheme:light;
-  --paper:#f6f4ef;
-  --paper-alt:#e9e5dc;
-  --ink:#252722;
-  --muted:#66675f;
-  --line:#c9c7bd;
-  --rust:#9d503b;
-  --green:#263d36;
+  --paper:#f4f9ff;
+  --paper-alt:#dceeff;
+  --ink:#173b5c;
+  --muted:#52718b;
+  --line:#c5def2;
+  --rust:#347fb2;
+  --green:#28658f;
   --serif:Georgia,"Times New Roman",serif;
   --sans:"Avenir Next",Avenir,"Segoe UI",Arial,sans-serif
 }
@@ -31,7 +31,9 @@ img {
   object-fit:cover
 }
 a {
-  color:inherit
+  color:var(--sky-link, #347fb2);
+  text-decoration:underline;
+  text-underline-offset:4px;
 }
 .skip-link {
   position:absolute;
@@ -144,7 +146,7 @@ a {
 .hero-intro {
   max-width:480px;
   margin:0;
-  color:#50524c;
+  color:var(--muted);
   font-size:1.03rem;
   line-height:1.8
 }
@@ -173,7 +175,7 @@ a {
   color:white
 }
 .button-dark span {
-  color:#d79078
+  color:#cce7fb
 }
 .button-dark:hover {
   background:var(--rust)
@@ -183,7 +185,7 @@ a {
   background:var(--paper)
 }
 .button-light:hover {
-  background:#e8c9bc
+  background:#dceeff
 }
 .text-action {
   display:inline-flex;
@@ -259,7 +261,7 @@ a {
 }
 .section-intro>p:last-child {
   max-width:445px;
-  color:#55574f;
+  color:var(--muted);
   line-height:1.75;
   font-size:.96rem
 }
@@ -271,7 +273,7 @@ a {
 }
 .service-item {
   padding:1.2rem 0 1.35rem;
-  border-bottom:1px solid #c1bdb2
+  border-bottom:1px solid var(--line)
 }
 .service-item h3 {
   margin:0 0 .45rem;
@@ -280,7 +282,7 @@ a {
 }
 .service-item p {
   margin:0;
-  color:#55574f;
+  color:var(--muted);
   font-size:.81rem;
   line-height:1.65
 }
@@ -367,7 +369,7 @@ a {
 .identity-body>p {
   max-width:500px;
   margin:0 0 1.7rem;
-  color:#53554f;
+  color:var(--muted);
   font:1.1rem/1.75 var(--serif)
 }
 .online {
@@ -380,7 +382,7 @@ a {
   color:var(--paper)
 }
 .online .eyebrow {
-  color:#df9e83
+  color:#cce7fb
 }
 .online h2 {
   max-width:640px;
@@ -390,13 +392,13 @@ a {
 }
 .online-copy>p:not(.eyebrow) {
   max-width:570px;
-  color:#d4d8d1;
+  color:#e5f3ff;
   font-size:.91rem;
   line-height:1.8
 }
 .online-copy .online-lead {
   font:1.19rem/1.65 var(--serif)!important;
-  color:#f6f4ef!important
+  color:#f4f9ff!important
 }
 .online .button {
   margin-top:1.3rem
@@ -405,14 +407,14 @@ a {
   position:relative;
   height:430px;
   margin:0;
-  background:#34443e
+  background:#28658f
 }
 .campaign-image img {
   opacity:.94
 }
 .closing {
   padding:100px 12.5% 106px;
-  background:#e8e3d8
+  background:#e5f3ff
 }
 .closing h2 {
   margin:1.3rem 0 2.2rem;
@@ -425,12 +427,12 @@ a {
   justify-content:space-between;
   gap:3rem;
   padding-top:1.5rem;
-  border-top:1px solid #c6c1b6
+  border-top:1px solid var(--line)
 }
 .closing-end p {
   max-width:470px;
   margin:0;
-  color:#55574f;
+  color:var(--muted);
   font-size:.97rem;
   line-height:1.75
 }
@@ -457,7 +459,7 @@ a {
 .contact-copy>p:first-child {
   max-width:490px;
   margin:0 0 1.65rem;
-  color:#53554f;
+  color:var(--muted);
   font:1.1rem/1.7 var(--serif)
 }
 .phone-note {
@@ -500,14 +502,14 @@ a {
   bottom:20px;
   padding:.8rem 1.1rem;
   border-radius:999px;
-  background:#287c53;
+  background:#28658f;
   color:#fff;
   font-size:.75rem;
   font-weight:650;
   text-decoration:none
 }
 .whatsapp-float:hover {
-  background:#1d6542
+  background:#204e73
 }
 a:focus-visible,button:focus-visible {
   outline:2px solid var(--rust);

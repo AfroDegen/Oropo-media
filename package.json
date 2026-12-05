@@ -1,0 +1,25 @@
+{
+  "name": "oropo-media",
+  "version": "1.0.0",
+  "description": "Responsive one-page website for Oropo Media. The site uses semantic HTML, custom CSS and a small vanilla JavaScript file. It has no build step or runtime framework; open `index.html` directly or serve the folder with any static file server.",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tailwindcss -i ./src.css -o ./assets/site.css --minify"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AfroDegen/Oropo-media.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AfroDegen/Oropo-media/issues"
+  },
+  "homepage": "https://github.com/AfroDegen/Oropo-media#readme",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
